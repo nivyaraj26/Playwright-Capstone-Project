@@ -11,8 +11,8 @@ test('Multiple File Upload', async ({ uploadsDownloadsUtils }) => {
     console.log('Selected Files:', result.selectedFiles);
     console.log('Upload Status:', result.uploadStatus);
 
-    expect(result.selectedFiles).toContain('sample1.png');
-    expect(result.selectedFiles).toContain('sample2.png');
+    expect(result.selectedFiles).toContain('Sample1.png');
+    expect(result.selectedFiles).toContain('Sample2.png');
     expect(result.uploadStatus).not.toBe('');
 });
 
