@@ -198,6 +198,33 @@ This workflow is configured to support automated Playwright test execution throu
 GitHub: https://github.com/nivyaraj26/Playwright-Capstone-Project
 
 ---
+## Allure Test Report
+
+This project integrates Allure Reporting to provide detailed test execution results, including test status, screenshots, videos, and Playwright traces.
+
+### Overview Dashboard
+![Allure Overview](screenshots/allure-overview.png)
+
+### Test Suites
+![Allure Suites](screenshots/allure-suites.png)
+
+### Execution Graphs
+![Allure Graphs](screenshots/allure-graphs.png)
+
+### Viewing the Report
+
+The Allure HTML report is generated automatically through GitHub Actions and uploaded as a downloadable workflow artifact.
+
+1. Navigate to the repository's **Actions** tab.
+2. Open the latest Playwright Tests workflow run.
+3. Download the `allure-report` artifact.
+4. Extract the downloaded ZIP file.
+5. Open the report locally using:
+
+```bash
+npx allure open allure-report
+```
+
 
 **Author:** Nivya Raj
 
