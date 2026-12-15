@@ -17,10 +17,10 @@ jobs:
       run: npm ci
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps
-    - - name: Run Playwright tests
-        run: npx playwright test
-        env:
-          BASE_URL: https://playwrightlab.github.io/
+    - name: Run Playwright tests
+      run: npx playwright test
+      env:
+        BASE_URL: https://playwrightlab.github.io/
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:
