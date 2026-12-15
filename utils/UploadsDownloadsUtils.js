@@ -10,8 +10,8 @@ class UploadsDownloadsUtils {
         const page = this.uploadsDownloadsPage;
 
         await page.multiFileInput.setInputFiles([
-            path.resolve(__dirname, '../test-data/sample1.png'),
-            path.resolve(__dirname, '../test-data/sample2.png')
+            path.resolve(__dirname, '../test-data/Sample1.png'),
+            path.resolve(__dirname, '../test-data/Sample2.png')
         ]);
 
         const selectedFiles = await page.multiFileList.innerText();
