@@ -1,0 +1,11 @@
+Full Name: Nivya Raj
+Email: niv@gmail.com
+Phone: 4165550123
+Date of Birth: 1999-01-01
+Country: India
+Bio: I am AI software engineer.
+JavaScript Checked: true
+Female Radio Checked: true
+Volume: 75
+Price: 800
+Color: #ff0000

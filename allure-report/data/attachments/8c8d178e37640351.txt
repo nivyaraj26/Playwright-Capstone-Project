@@ -1,0 +1,8 @@
+Login successful
+Page Title: PlayLab — Playwright Practice Arena
+Explore Button Visible: true
+Section Title: Form Elements
+Form Elements Section In Viewport: true
+Order placed item: Lamborghini Huracan
+Order placed successfully: Order ID: ORD-MXOAFW7T3I2M
+Logout successful

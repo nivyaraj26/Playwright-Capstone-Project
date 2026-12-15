@@ -1,0 +1,5 @@
+Initial Value: 0
+After Increment: 1
+After Decrement: 0
+Before Reset: 2
+After Reset: 0

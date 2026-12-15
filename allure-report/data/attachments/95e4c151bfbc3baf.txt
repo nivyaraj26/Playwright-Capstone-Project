@@ -1,0 +1,14 @@
+Before Reordering: [
+  ' Check emails',
+  ' Write code',
+  ' Review PRs',
+  ' Run tests',
+  ' Deploy'
+]
+After Reordering: [
+  ' Check emails',
+  ' Deploy',
+  ' Write code',
+  ' Review PRs',
+  ' Run tests'
+]

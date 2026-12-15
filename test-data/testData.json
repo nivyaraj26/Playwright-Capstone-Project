@@ -1,0 +1,72 @@
+
+{
+  "homepage": {
+    "expectedTitle": "Playwright"
+  },
+  "login": {
+    "username": "test@playlab.com",
+    "password": "Password123"
+  },
+
+
+"shopping": {
+  "productName": "Lamborghini Huracan",
+  "couponCode": "FLAT10",
+  "shipping": {
+    "fullName": "Test User",
+    "address": "123 Test Street",
+    "city": "Toronto",
+    "pincode": "M5V 2T6",
+    "phone": "4165550123"
+  },
+  "payment": {
+    "method": "Cash on Delivery"
+  }
+},
+"FormElements": {
+  "fullname": "Nivya Raj",
+  "email": "niv@gmail.com",
+  "password": "Password123",
+  "phone": "4165550123",
+  "dob": "1999-01-01",
+  "country": "India",
+  "bio": "I am AI software engineer.",
+  "volume": 75,
+  "price": 800,
+  "color": "#ff0000",
+  "multiSelect": {
+    "frameworks": [
+        "React",
+        "Vue.js",
+        "Angular"
+    ]}
+},
+"Table":{
+    "userId": "3",
+    "expectedUser": {
+        "name": "Charlie Brown",
+        "email": "charlie@example.com",
+        "role": "viewer",
+        "status": "inactive"
+    },
+    "newUser": {
+    "name": "Hari",
+    "email": "Hari@example.com",
+    "role": "Editor"}
+    
+  },
+
+    "inlineTable": {
+        "oldName": "MacBook Pro",
+        "newName": "MacBook Air"
+    },
+    "ProductDetails": {
+    "productName": "MacBook Air",
+    "newPrice": "1999",
+    "newQuantity": "3"
+}
+}
+
+
+
+

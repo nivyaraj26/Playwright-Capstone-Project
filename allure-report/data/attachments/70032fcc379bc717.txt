@@ -1,0 +1,2 @@
+Spawned Button Visible: true
+Spawned Button Text: Click Me!

@@ -1,0 +1,5 @@
+API Result: {
+  initialText: 'Click to fetch data...',
+  finalText: 'Fetching data...',
+  resultUpdated: true
+}

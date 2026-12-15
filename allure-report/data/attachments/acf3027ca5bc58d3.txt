@@ -1,0 +1,759 @@
+Error Toast: Play
+Lab
+Locators
+Menu ▾
+Login
+Your Automation Playground
+Master Playwright
+Test Automation
+
+A beautifully crafted practice arena with every UI pattern you need to become a Playwright expert. Forms, tables, modals, drag & drop, shadow DOM, iframes, and much more.
+
+Explore
+19
+SECTIONS
+200
+ELEMENTS
+65
+PATTERNS
+01
+Form Elements
+
+Practice with every type of form input, validation, and interaction pattern.
+
+ Registration Form
+VALIDATION
+Full Name *
+Email Address *
+Password *
+Phone Number
+Date of Birth
+Country
+Select country...
+United States
+United Kingdom
+Canada
+Australia
+Germany
+France
+Japan
+India
+Brazil
+Gender
+ Male
+ Female
+ Other
+Skills
+ JavaScript
+ Python
+ Java
+ C#
+Bio
+0/200
+ I agree to the Terms & Conditions
+Register
+Reset
+ Sliders & Range
+INPUT
+Volume: 50%
+Price Range: $500
+Favorite Color
+ #6366f1
+ File Upload
+UPLOAD
+
+Drag & drop files here or browse
+
+Supports: Images, PDF, DOC (Max 5MB)
+ Auto-Suggest
+NO DOM
+Search Programming Languages
+ Multi-Select
+SELECT
+Select Frameworks
+React
+Vue.js
+Angular
+Svelte
+Next.js
+Nuxt.js
+Remix
+Astro
+
+Hold Ctrl/Cmd to select multiple
+
+Dropdown Variants
+
+Different dropdown patterns for comprehensive automation practice.
+
+ Custom Dropdown
+CLICK
+Select Priority
+Choose priority...
+ Searchable Dropdown
+FILTER
+Select City
+ Grouped Options
+OPTGROUP
+Select a Vehicle
+Choose vehicle...
+Sedan
+SUV
+Hatchback
+Coupe
+Pickup
+Semi Truck
+Motorcycle
+Scooter
+Bicycle
+ Cascading Dropdowns
+DEPENDENT
+Continent
+Select continent...
+Asia
+Europe
+Americas
+Country
+Select continent first...
+City
+Select country first...
+ Multi-Select Checkboxes
+MULTI
+Select Toppings
+Select toppings...
+ Disabled Options
+STATES
+Select Plan
+Choose a plan...
+Free
+Starter — $9/mo
+Pro — $29/mo (Sold Out)
+Enterprise — $99/mo
+Custom — Contact Us (Coming Soon)
+ Focus-Gated Dropdown
+NO DOM
+
+Options disappear from DOM when element loses focus. Enable "Emulate a focused page" in DevTools to inspect.
+
+Job Title
+-- Select --
+ Delayed Dropdown
+ASYNC
+
+Click to load options after a 2-second delay (simulates API fetch).
+
+Load Options
+Select Category
+Click button to load...
+02
+Data Tables
+
+Sortable, filterable, and paginated data tables for comprehensive testing.
+
+ User Management
+5 per page
+10 per page
+15 per page
+All Roles
+Admin
+Editor
+Viewer
++ Add User
+	ID ↕	NAME ↕	EMAIL ↕	ROLE	STATUS ↕	ACTIONS
+	1	Alice Johnson	alice@example.com	admin	active	
+
+	2	Bob Smith	bob@example.com	editor	active	
+
+	3	Charlie Brown	charlie@example.com	viewer	inactive	
+
+	4	Diana Prince	diana@example.com	admin	active	
+
+	5	Ethan Hunt	ethan@example.com	editor	pending	
+Showing 1-5 of 15 entries
+1
+2
+3
+ Inline Editable Table
+EDITABLE
+PRODUCT	PRICE	QUANTITY	TOTAL
+MacBook Pro	2499	1	$2,499
+iPhone 15 Pro	1199	2	$2,398
+AirPods Max	549	1	$549
+Grand Total:	$5,446
+ Dynamic Table
+RANDOMIZED
+
+Columns and rows change position on every page reload. Cell values are random.
+
+FRUIT	STOCK	SEASON	PRICE (₹/KG)	COLOR	WEIGHT (G)
+Grapes	1	Monsoon	₹121	Purple	362
+Orange	125	Winter	₹307	Orange	95
+Banana	158	All Year	₹439	Green	685
+Apple	31	Winter	₹334	Red	308
+Mango	103	Summer	₹173	Yellow	560
+03
+Interactions
+
+Drag & drop, hover effects, context menus, and click interactions.
+
+ Drag & Drop
+DND
+
+Reorder the items by dragging:
+
+ Check emails
+ Write code
+ Review PRs
+ Run tests
+ Deploy
+
+ Drop here to remove
+
+ Hover Effects
+HOVER
+Hover me
+Scale
+Rotate
+Color
+Hover for tooltip
+Double Click Me 
+Right Click Me 
+ Context Menu
+MENU
+
+Right-click anywhere in this area
+
+Toggle Buttons
+B
+I
+U
+Notifications
+OFF
+04
+Shopping
+
+A complete e-commerce workflow — browse products, add to cart, apply coupons, and checkout.
+
+LUXURY
+Lamborghini Huracan
+
+V10 engine, 630 HP, 0-100 in 2.9s
+
+₹3,21,00,000
+Add to Cart
+Buy Now
+SPORT
+Triumph Speed Triple 1200
+
+1160cc triple engine, 180 HP, Ohlins suspension
+
+₹16,95,000
+Add to Cart
+Buy Now
+CLASSIC
+Seiko Presage Cocktail Time
+
+Automatic movement, sapphire crystal, 50m WR
+
+₹32,500
+Add to Cart
+Buy Now
+LUXURY
+Oceanis Luxury Yacht
+
+Spacious deck, premium cabin, and smooth coastal cruising
+
+₹1,85,00,000
+Add to Cart
+Buy Now
+ Available Offers
+FLAT10 — 10% off on orders above ₹50,000
+SPEED20 — 20% off on automobiles
+FIRST500 — ₹500 off on your first order
+Shopping Cart
+0
+
+Your cart is empty.
+
+05
+Dynamic Content
+
+Practice waiting for elements, handling loading states, and dynamic DOM changes.
+
+ Delayed Loading
+WAIT
+Delay (seconds):
+1 second
+2 seconds
+3 seconds
+5 seconds
+Load Content
+Content will appear here...
+ Visibility Controls
+DOM
+Show Element
+Hide Element
+Toggle
+
+ I'm visible!
+
+Add Element
+Remove Element
+Disable Input Enable Input 
+Start / Stop Toggle
+Start Status: Stopped
+ Counter & Timer
+STATE
+−
+0
++
+Reset
+Auto-updating Timer
+00:00
+Start
+Stop
+Reset
+ Progress Indicators
+PROGRESS
+Download Progress
+0%
+Simulate Download
+Circular Progress
+Click to load
+Toggle Spinner
+Skeleton Loading
+Toggle Skeleton
+06
+Modals & Alerts
+
+Dialog boxes, confirmation prompts, toast notifications, and alerts.
+
+ Modal Dialogs
+MODAL
+Open Modal
+Confirm Dialog
+Prompt Dialog
+Nested Modal
+HTTP Basic Auth
+AUTH
+
+Opens the real native HTTP Basic Authentication popup (server returns 401). Handle it in Playwright via httpCredentials.
+
+Username: admin
+Password: password123
+Open Basic Auth Popup
+ Notifications
+TOAST
+Success Toast
+Error Toast
+Warning Toast
+Info Toast
+Native Dialogs
+NATIVE
+window.alert()
+window.confirm()
+window.prompt()
+Inline Alerts
+ALERT
+ Success! Operation completed.
+ Error! Something went wrong.
+ Warning! Please check your input.
+ Info: System will restart at midnight.
+07
+Tabs & Accordion
+
+Tabbed interfaces and collapsible content panels.
+
+ Tabs
+Overview
+Features
+Pricing
+Disabled
+Overview
+
+PlayLab is a comprehensive test automation practice website designed for learning Playwright, Selenium, Cypress, and other browser automation tools.
+
+ Accordion
+What is Playwright?
+▼
+
+Playwright is a modern end-to-end testing framework created by Microsoft. It supports Chromium, Firefox, and WebKit browsers with a single API.
+
+Why use this practice site?
+▼
+
+This site provides a safe environment to practice various automation scenarios without affecting real applications. It covers forms, tables, modals, drag & drop, and more.
+
+How to get started?
+▼
+
+Install Playwright with npm init playwright@latest, then write your tests targeting this site's elements using the provided data-testid attributes.
+
+Can I contribute?
+▼
+
+Absolutely! Fork the repository, add new practice sections, and submit a pull request. All contributions are welcome.
+
+08
+Frames & Windows
+
+Practice with iframes, new windows, and cross-frame interactions.
+
+ iFrame
+FRAME
+ Nested Frames
+NESTED
+ External iFrame
+EXTERNAL
+ Window Handling
+WINDOW
+Open New Tab
+Open Popup Window
+Print Dialog
+09
+Uploads & Downloads
+
+Single/multiple file upload flows plus a real PDF to test browser download/viewer behavior.
+
+ Single File Upload
+SINGLE
+
+Drag & drop a file here or browse
+
+One file only (Max 5MB)
+Upload 
+ Multiple File Upload
+MULTIPLE
+
+Drag & drop files here or browse
+
+Multiple files allowed (Max 5MB each)
+Upload 
+ Downloads
+PDF
+Download PDF
+Open PDF
+10
+Shadow DOM
+
+Elements encapsulated within Shadow DOM for advanced testing.
+
+ Shadow DOM Elements
+ Nested Shadow DOM
+11
+Advanced Scenarios
+
+Complex patterns for advanced automation practice.
+
+ Infinite Scroll
+SCROLL
+1
+Item #1
+Loaded at 11:34:07 AM
+2
+Item #2
+Loaded at 11:34:07 AM
+3
+Item #3
+Loaded at 11:34:07 AM
+4
+Item #4
+Loaded at 11:34:07 AM
+5
+Item #5
+Loaded at 11:34:07 AM
+6
+Item #6
+Loaded at 11:34:07 AM
+7
+Item #7
+Loaded at 11:34:07 AM
+8
+Item #8
+Loaded at 11:34:07 AM
+9
+Item #9
+Loaded at 11:34:07 AM
+10
+Item #10
+Loaded at 11:34:07 AM
+ Clipboard & Keys
+KEYBOARD
+Copy to clipboard
+Copy
+Keyboard Events
+Press any key...
+Paste Area
+ API & Network
+API
+Fetch API Data
+Click to fetch data...
+Local Storage
+Set
+Get
+Clear All
+ Image Gallery with Lightbox
+GALLERY
+
+Mountains
+
+Ocean
+
+Forest
+
+Desert
+
+Arctic
+
+Spring
+
+12
+Multi-Step Wizard
+
+Navigate through a multi-step form with validation at each step.
+
+1
+Personal
+2
+Address
+3
+Payment
+4
+Review
+Personal Information
+First Name *
+Last Name *
+Email *
+Back
+Next
+Cookie Consent
+
+We use cookies to enhance your experience. Read our Privacy Policy for details.
+
+Settings
+Reject All
+Accept All
+13
+Carousel / Slider
+
+Image carousel with navigation, autoplay, and indicator dots.
+
+Welcome to PlayLab
+
+Your ultimate Playwright practice arena
+
+50+ UI Elements
+
+Forms, tables, modals, and much more
+
+Real-World Patterns
+
+Practice with patterns you'll find in production
+
+Completely Free
+
+Open source and free to use for learning
+
+Autoplay
+Slide 2 of 4
+14
+Network & API
+
+Practice intercepting network requests, mocking APIs, and handling responses.
+
+ Fetch Users API
+GET
+
+Fetches from https://jsonplaceholder.typicode.com/users
+
+Fetch Users
+Click to fetch...
+ Submit Data API
+POST
+Title
+Body
+Submit POST
+Submit to see response...
+ Slow API (Timeout)
+DELAY
+
+Simulates a slow API response for testing timeouts.
+
+Response Delay
+2 seconds
+5 seconds
+10 seconds
+Call Slow API
+Waiting...
+ Error Responses
+ERRORS
+
+Trigger different HTTP error responses:
+
+400 Bad Request
+401 Unauthorized
+403 Forbidden
+404 Not Found
+500 Server Error
+Click an error code...
+15
+Flaky & Retry Elements
+
+Elements that randomly appear, disappear, or change — great for practicing waitFor and retry logic.
+
+ Random Appear
+FLAKY
+
+This element randomly appears/disappears every 2 seconds:
+
+Now you see me!
+Hidden
+ Delayed Button
+WAIT
+
+Button appears after a random delay (1-5s):
+
+Spawn Button
+ Changing Text
+FLAKY
+
+Text changes every 3 seconds — wait for the right one:
+
+Please wait...
+
+Try waiting for: "Success! Click now"
+
+16
+Custom Date Picker
+
+A custom calendar widget — more realistic than native date inputs.
+
+ Calendar Picker
+Select a Date
+ Typable Date
+A date you can type or pick
+ Month / Year Picker
+Choose a month and year
+ Date Range
+Start Date
+End Date
+Calculate Duration
+17
+Media Player
+
+Audio and video controls for testing media interactions.
+
+ Video Player
+0:00
+Seek
+ Audio Player
+Sample Audio Track
+
+PlayLab Demo Audio
+
+0:00
+18
+Accessibility (a11y)
+
+Test ARIA attributes, keyboard navigation, focus management, and screen reader support.
+
+ Keyboard Navigation
+
+Use Tab / Shift+Tab to navigate, Enter/Space to activate:
+
+Button 1
+Button 2
+Button 3
+Skip Link
+Skip to content
+
+Scroll content area...
+
+More content...
+
+Even more content...
+
+Target content reached!
+ ARIA Attributes
+ Search results update as you type
+ARIA Expanded / Controls
+Toggle Panel
+Focus Trap (Modal-like)
+Open Focus Trap
+19
+Responsive Testing
+
+Elements that change behavior and visibility based on viewport size.
+
+ Viewport-Aware Elements
+Desktop Only
+Visible at > 768px
+Always Visible
+Visible at all sizes
+
+Current viewport: 1280px × 720px
+
+Breakpoint: DESKTOP
+
+Responsive Layout Change
+
+These cards stack on mobile but display side-by-side on desktop.
+
+Card A
+Card B
+Card C
+20
+Protected Content
+
+Content that requires authentication — practice testing auth guards.
+
+ Protected Area
+Authentication Required
+
+You must be logged in to view this content.
+
+Login with: test@playlab.com / Password123
+
+Login to Access
+ PlayLab
+
+The ultimate practice playground for test automation engineers.
+
+Quick Links
+Forms
+Tables
+Interactions
+Dynamic
+More Sections
+Modals
+Frames
+Shadow DOM
+Advanced
+Wizard
+Carousel
+Network
+Flaky
+Date Picker
+Media
+Accessibility
+Responsive
+Resources
+Playwright Docs
+Login Page
+Privacy Policy
+Terms of Service
+Contact
+Connect
+LinkedIn
+
+© 2026 PlayLab. Built for learning Playwright automation.
+Site Owner: S Sagar
+
+Made by Claude Opus 4.8
+
+↑ Back to Top
+Error!
+
+Something went wrong. Please try again.
+
+×

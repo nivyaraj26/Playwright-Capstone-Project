@@ -1,0 +1,4 @@
+Tooltip Text: 
+Tooltip Visible: true
+Double Click Result: Double-clicked!
+Right Click Result: Right-clicked!

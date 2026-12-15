@@ -1,0 +1,7 @@
+Confirm Modal Visible: true
+Confirm Modal Title: Confirm Action
+After Confirm: Confirmed!
+Overlay After Confirm: false
+Cancel Modal Visible: true
+After Cancel: Confirmed!
+Overlay After Cancel: false

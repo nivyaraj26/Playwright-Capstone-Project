@@ -1,0 +1,5 @@
+Native Confirm Details: {
+  confirmMessage: 'Do you want to continue?',
+  afterAccept: 'Confirm result: true',
+  afterDismiss: 'Confirm result: false'
+}

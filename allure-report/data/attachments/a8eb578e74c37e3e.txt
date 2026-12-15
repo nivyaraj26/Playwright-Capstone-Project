@@ -1,0 +1,5 @@
+Modal Visible: true
+Modal Title: Sample Modal
+Entered Feedback: This is my feedback
+Dialog Result: Modal confirmed with: "This is my feedback"
+Modal After Confirm: false

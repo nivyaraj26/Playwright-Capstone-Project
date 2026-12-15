@@ -1,0 +1,2 @@
+Input Value: Playwright Shadow DOM Test
+Shadow DOM Result: You typed: "Playwright Shadow DOM Test"

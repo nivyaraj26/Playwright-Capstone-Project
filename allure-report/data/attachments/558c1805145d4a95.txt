@@ -1,0 +1,6 @@
+Parent Modal Visible: true
+Nested Modal Visible: true
+Nested Modal Title: Nested Modal
+Nested Modal After Close: false
+Parent Modal After Nested Close: true
+Parent Modal After Closing: false

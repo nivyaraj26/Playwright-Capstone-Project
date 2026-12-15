@@ -1,0 +1,20 @@
+Generated Test Data: {
+  firstName: 'Bessie',
+  lastName: 'Kassulke',
+  email: 'Bessie.Kassulke@yahoo.com',
+  street: '7674 Jast Square',
+  city: 'Ellicott City',
+  zip: '39015'
+}
+Review Summary: Name: Bessie Kassulke
+
+Email: Bessie.Kassulke@yahoo.com
+
+Address: 7674 Jast Square, Ellicott City 39015
+
+Card: 4111111111111111
+Success Message: Order Submitted!
+
+Your order has been placed successfully.
+
+Start Over

@@ -1,0 +1,5 @@
+New Tab Details: {
+  opened: true,
+  url: 'https://playwrightlab.github.io/login.html',
+  title: 'PlayLab — Login'
+}

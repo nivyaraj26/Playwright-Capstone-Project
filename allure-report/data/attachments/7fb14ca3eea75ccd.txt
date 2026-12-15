@@ -1,0 +1,137 @@
+Table Count: 1
+Table Headers: [
+  '',        'ID ↕',
+  'Name ↕',  'Email ↕',
+  'Role',    'Status ↕',
+  'Actions'
+]
+Total Rows: 5
+All User Records: [
+  [
+    '',
+    '1',
+    'Alice Johnson',
+    'alice@example.com',
+    'admin',
+    'active',
+    ''
+  ],
+  [ '', '2', 'Bob Smith', 'bob@example.com', 'editor', 'active', '' ],
+  [
+    '',
+    '3',
+    'Charlie Brown',
+    'charlie@example.com',
+    'viewer',
+    'inactive',
+    ''
+  ],
+  [
+    '',
+    '4',
+    'Diana Prince',
+    'diana@example.com',
+    'admin',
+    'active',
+    ''
+  ],
+  [
+    '',
+    '5',
+    'Ethan Hunt',
+    'ethan@example.com',
+    'editor',
+    'pending',
+    ''
+  ]
+]
+User Found: [
+  '',
+  '3',
+  'Charlie Brown',
+  'charlie@example.com',
+  'viewer',
+  'inactive',
+  ''
+]
+User details verified successfully
+Matching Users: [
+  [
+    '',
+    '1',
+    'Alice Johnson',
+    'alice@example.com',
+    'admin',
+    'active',
+    ''
+  ],
+  [ '', '2', 'Bob Smith', 'bob@example.com', 'editor', 'active', '' ],
+  [
+    '',
+    '4',
+    'Diana Prince',
+    'diana@example.com',
+    'admin',
+    'active',
+    ''
+  ],
+  [
+    '',
+    '6',
+    'Fiona Apple',
+    'fiona@example.com',
+    'viewer',
+    'active',
+    ''
+  ],
+  [
+    '',
+    '8',
+    'Hannah Montana',
+    'hannah@example.com',
+    'viewer',
+    'active',
+    ''
+  ],
+  [
+    '',
+    '10',
+    'Julia Roberts',
+    'julia@example.com',
+    'editor',
+    'active',
+    ''
+  ],
+  [
+    '',
+    '11',
+    'Kevin Hart',
+    'kevin@example.com',
+    'viewer',
+    'active',
+    ''
+  ],
+  [
+    '',
+    '13',
+    'Mike Tyson',
+    'mike@example.com',
+    'editor',
+    'active',
+    ''
+  ],
+  [
+    '',
+    '15',
+    'Oscar Wilde',
+    'oscar@example.com',
+    'admin',
+    'active',
+    ''
+  ]
+]
+Total Matching Users: 9
+Search Results: [
+  [ '', '9', 'Ivan Drago', 'ivan@example.com', 'admin', 'pending', '' ]
+]
+Total Search Results: 1

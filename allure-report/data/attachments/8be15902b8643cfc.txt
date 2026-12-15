@@ -1,0 +1,4 @@
+Error Alert: {
+  errorAlertVisible: true,
+  errorAlertText: ' Error! Something went wrong.'
+}

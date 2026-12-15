@@ -1,0 +1,17 @@
+Tooltip Text: I'm a tooltip!
+Before Scale: {
+  x: 691.6375122070312,
+  y: 386.3000183105469,
+  width: 42.7249755859375,
+  height: 19.199981689453125
+}
+After Scale: {
+  x: 689.5012817382812,
+  y: 385.3399963378906,
+  width: 46.9974365234375,
+  height: 21.120025634765625
+}
+Before Rotate: none
+After Rotate: matrix(0.984808, 0.173648, -0.173648, 0.984808, 0, 0)
+Before Color: rgb(241, 245, 249)
+After Color: rgb(99, 102, 241)

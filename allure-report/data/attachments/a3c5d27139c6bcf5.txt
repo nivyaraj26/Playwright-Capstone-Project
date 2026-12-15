@@ -1,0 +1,5 @@
+Initial Timer: 00:00
+After Start: 00:02
+After Stop: 00:02
+After Waiting: 00:02
+After Reset: 00:00

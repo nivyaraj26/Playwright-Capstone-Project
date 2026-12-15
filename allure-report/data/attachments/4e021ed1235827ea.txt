@@ -1,0 +1,6 @@
+Updated Product Name: MacBook Air
+Expected Row Total: 5997
+Actual Row Total: $5,997
+Expected Grand Total: 8944
+Actual Grand Total: Grand Total:
+                  $8,944
