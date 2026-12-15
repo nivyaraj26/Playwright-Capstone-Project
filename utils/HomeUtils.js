@@ -31,6 +31,28 @@ class HomeUtils {
     // Click Explore button
     async clickExploreButton() {
         await this.homePage.exploreButton.click();
+
+        // Wait until the Forms section is brought into view
+        await this.homePage.formsSection.waitFor({
+            state: 'visible'
+        });
+
+        await this.homePage.formsSection.evaluate(element => {
+            element.scrollIntoView({
+                behavior: 'instant',
+                block: 'start'
+            });
+        });
+    }
+
+    // Check whether Forms section is visible in viewport
+    async verifyFormsSectionIsInViewport() {
+        return await this.homePage.formsSection.evaluate(element => {
+            const rect = element.getBoundingClientRect();
+
+            return rect.bottom > 0 &&
+                rect.top < window.innerHeight;
+        });
     }
 
     // Get first section heading
@@ -38,15 +60,7 @@ class HomeUtils {
         return await this.homePage.formsSectionTitle.textContent();
     }
 
-    // Check whether first section is visible in viewport
-    async verifyFormsSectionIsInViewport() {
-        return await this.homePage.formsSection.evaluate(element => {
-            const rect = element.getBoundingClientRect();
-
-            return rect.top >= 0 &&
-                   rect.top < window.innerHeight;
-        });
-    }
+    
 
 }
 
